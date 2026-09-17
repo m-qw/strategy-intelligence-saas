@@ -1,48 +1,165 @@
-# Strategy Intelligence Engine
+# SABR
 
-**An AI-assisted quantitative research platform designed to determine which trading strategy archetype is best suited to a given market environment — built around statistically validated research methodology rather than signal generation.**
+## Market Environment Intelligence Research Project
 
-> This is a portfolio showcase. Source code is private due to ongoing research and intellectual property considerations. Technical walkthroughs and demonstrations are available on request.
+SABR is a research-driven project focused on transforming complex financial market conditions into structured, measurable, and empirically testable representations.
 
----
+The project explores how financial market environments can be described systematically using market data, statistical analysis, and machine learning concepts.
 
-## The problem this project addresses
-
-Most retail trading systems ask *"which strategy makes the most money?"* — a question that invites overfitting, because backtests can always be tuned to look profitable in hindsight.
-
-This project asks a different, harder question instead:
-
-> **When does a given strategy's edge hold, and when does it break down?**
-
-The goal is a *Performance Protection Layer*: a system that understands the conditions under which a strategy archetype (trend-following, momentum, breakout, mean-reversion, range, swing) is likely to succeed or fail — rather than a black-box signal generator.
+Rather than starting with a predictive model or trading strategy, SABR begins by defining the market phenomena of interest, translating them into research questions, developing candidate measurements, and evaluating them empirically before implementation.
 
 ---
 
-## Research methodology
+## Project Objective
 
-Every strategy candidate is pushed through a validation pipeline built around one governing rule: **a good backtest result is treated as a bug until proven otherwise.**
+Financial markets contain multiple interacting dimensions that cannot always be represented effectively by a single indicator or model.
 
-- **Archetype specification** — each strategy family is defined as a frozen, falsifiable behavioral spec before any code is written, closing off ambiguities that would otherwise let a result be rationalized after the fact.
-- **Causality auditing** — every signal is verified against deliberately corrupted future data to guarantee zero lookahead bias.
-- **Parameter robustness testing** — strategies are evaluated across a small, pre-committed parameter grid to distinguish a genuine performance *plateau* from an overfit *island* (a single lucky setting surrounded by failure).
-- **Walk-forward validation** — strategies are replayed across multiple pre-committed, non-overlapping historical periods with zero re-optimization, to test survival across different market regimes.
-- **Monte Carlo stress testing** — trade sequences are perturbed via order-shuffling and bootstrap resampling to separate genuine statistical edge from path-dependent luck or a small number of outlier trades.
-- **Multiple-testing bias correction** — every parameter and configuration tested across the pipeline is logged, so that final results can be corrected for selection bias rather than reported at face value.
+SABR approaches this problem by studying the market through several conceptual dimensions, including:
 
-Multiple strategy archetypes were evaluated through the complete validation pipeline. Several produced attractive historical results but failed robustness or walk-forward validation, demonstrating the importance of statistical validation over raw backtest performance. That asymmetry — some archetypes survive rigorous testing, most don't, and survival is often asset-specific — is itself a core research finding, feeding directly into the next phase: mapping *which market environment* predicts *which archetype* will hold.
+- Trend
+- Volatility
+- Market Structure
+- Liquidity
+- Participation
 
----
+These dimensions form a conceptual representation of **what** aspects of the market should be studied.
 
-## Skills demonstrated
-
-`Python` · `Quantitative Research Design` · `Statistical Validation` · `Time-Series Backtesting` · `Monte Carlo Simulation` · `Overfitting Prevention` · `Research Pipeline Architecture` · `pandas / numpy`
+The exact mathematical formulations, measurement methods, parameters, horizons, and validation procedures are treated separately as research decisions that require empirical justification.
 
 ---
 
-## Status
+## Research Approach
 
-Archetype discovery and validation (robustness, walk-forward, Monte Carlo) are complete for a working candidate. Current work focuses on statistical validation and market environment classification.
+SABR follows a structured research process:
+
+**Concept → Research Question → Candidate Formulations → Scientific Rationale → Empirical Tests → Decision**
+
+For each market concept, the project aims to:
+
+1. Define the financial phenomenon clearly.
+2. Translate the concept into a measurable research question.
+3. Develop alternative mathematical or statistical formulations.
+4. Establish the rationale behind each candidate formulation.
+5. Test the candidates using financial market data.
+6. Compare empirical behavior and limitations.
+7. Document the selected measurement and the reasoning behind it.
+
+This structure is intended to prevent implementation choices from being made before the underlying research question has been properly defined.
 
 ---
 
-*Interested in the technical details, code walkthrough, or full research log? Feel free to reach out.*
+## Data Analytics
+
+Data analysis is a central component of SABR.
+
+Market data is explored and transformed to understand the statistical behavior of candidate measurements before they become part of the system.
+
+The analytical workflow includes areas such as:
+
+- Data collection and preparation
+- Data cleaning and transformation
+- Exploratory Data Analysis (EDA)
+- Statistical analysis
+- Time-series analysis
+- Data visualization
+- Feature construction
+- Comparative empirical testing
+
+The objective is not simply to calculate indicators, but to determine whether a proposed measurement meaningfully captures the market phenomenon it is intended to represent.
+
+---
+
+## Machine Learning in Finance
+
+SABR also serves as an applied environment for exploring **Machine Learning in Finance**.
+
+Machine learning is treated as part of the analytical toolkit rather than as a replacement for financial reasoning or empirical validation.
+
+Relevant areas include:
+
+- Financial feature engineering
+- Time-series data
+- Feature evaluation
+- Statistical relationships
+- Model evaluation
+- Market-state representation
+- Empirical validation
+
+The project emphasizes understanding and validating financial variables before introducing more complex machine learning models.
+
+---
+
+## Research Architecture
+
+The project separates different layers of the research process.
+
+### Project Tree
+
+Defines the conceptual components of the market environment — **what should be measured**.
+
+It does not define formulas, thresholds, horizons, parameters, or implementation details.
+
+### Research Decisions
+
+Records the scientific and methodological decisions made during the research process.
+
+### Measurement Specifications
+
+Translate approved research decisions into precise and reproducible measurement definitions.
+
+### Research Workflow Protocol
+
+Defines the process used to move from an initial market concept to an empirically supported research decision.
+
+This separation keeps conceptual reasoning, empirical research, measurement design, and future implementation distinct.
+
+---
+
+## Current Stage
+
+SABR is currently in the **research and specification stage**.
+
+The current focus is on:
+
+- Defining market concepts
+- Formulating research questions
+- Designing candidate measurements
+- Establishing scientific rationale
+- Planning empirical tests
+- Documenting research decisions
+
+Software implementation is intentionally downstream of this process.
+
+---
+
+## Skills Demonstrated
+
+SABR brings together three areas of my technical development:
+
+**Computer Engineering**
+- Structured problem solving
+- Systems thinking
+- Technical analysis
+
+**Data Analytics**
+- Python
+- Data preparation and transformation
+- Exploratory Data Analysis
+- Statistical analysis
+- Data visualization
+- Time-series analysis
+
+**Machine Learning in Finance**
+- Financial feature engineering
+- Empirical testing
+- Model evaluation concepts
+- Market-data analysis
+- Research-driven ML workflows
+
+---
+
+## Project Status
+
+🚧 **Research & Development — In Progress**
+
+SABR is an evolving research project. Its specifications and methodologies are expected to develop as individual research questions are tested and validated.
